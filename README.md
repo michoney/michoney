@@ -1,6 +1,6 @@
 # Hi, I'm 超哥 (michoney) 👋
 
-**Founder of [Edy.AI.Studio](https://github.com/michoney/edystudio) · Shenzhen**
+**Founder of [Edy.AI.Studio](https://github.com/michoney/edystudio) · Singapore**
 
 I build AI-driven digital twin & creative tools — from real-time Earth monitoring, to 3D vehicle/product showcases, to creative coding galleries.
 
