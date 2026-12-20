@@ -22,6 +22,7 @@ I build AI-driven digital twin & creative tools — from real-time Earth monitor
 | [agency-agents-zh](https://github.com/michoney/agency-agents-zh) | 193 个即插即用的 AI 专家角色库 |
 | [hermes-skills](https://github.com/michoney/hermes-skills) | Hermes Agent 自定义技能集 |
 | [skill-library](https://github.com/michoney/skill-library) | 超哥 Hermes OpenClaw Claude Codex 综合技能库 |
+| [Blender](https://michoney.github.io/skill-library/#blender) | [栗子老师的材质 Skill](https://github.com/michoney/lizi-pbr-skill) · 25 件实物材质测试 · UV 展开、贴图烘焙、产品布光 |
 | [dsh-web-ui](https://github.com/michoney/dsh-web-ui) | DeepSeek Harness Web UI 插件与皮肤集合 |
 
 ### 🎨 3D / Creative / Game
